@@ -1,0 +1,43 @@
+{
+    "endpoints": {
+        "POST /user/get": {
+            "soap_action": "http://example.com/GetUser",
+            "template": "get_user.xml",
+            "soap_url": "https://api.legacy-system.com/service.asmx",
+            "ws_security": {
+                "enabled": true,
+                "type": "PasswordDigest", 
+                "username": "api_admin",
+                "password": "super-secret-password",
+                "use_timestamp": true,
+                "use_nonce": true
+            }
+        },
+	"GET /continnts/get": {
+            "soap_action": "http://webservices.oorsprong.org/websamples.countryinfo/CountryInfoService.wso",
+	    "template": "get_continents.xml",
+	    "soap_url": "http://webservices.oorsprong.org/websamples.countryinfo/CountryInfoService.wso",
+	    "ws_security": {
+                "enabled": false,
+                "type": "PasswordDigest", 
+                "username": "api_admin",
+                "password": "super-secret-password",
+                "use_timestamp": false,
+                "use_nonce": false
+            }
+	},
+	"POST /country/info": {
+            "soap_action": "FullCountryInfo",
+            "template": "country_info.xml",
+            "soap_url": "http://webservices.oorsprong.org/websamples.countryinfo/CountryInfoService.wso",
+            "ws_security": {
+                "enabled": true,
+                "type": "PasswordDigest",
+                "username": "guest_user",
+                "password": "guest_password",
+                "use_timestamp": true,
+                "use_nonce": true
+            }
+        }	
+    }
+}

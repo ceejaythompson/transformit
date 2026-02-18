@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:web="http://www.oorsprong.org/websamples.countryinfo">
+  <soap:Header>
+    {{WSSE_HEADER}}
+  </soap:Header>
+  <soap:Body>
+    <web:FullCountryInfo>
+      <web:sCountryISOCode>{{iso_code}}</web:sCountryISOCode>
+    </web:FullCountryInfo>
+  </soap:Body>
+</soap:Envelope>

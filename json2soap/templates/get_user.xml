@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:web="http://example.com/">
+   <soapenv:Header>
+      {{WSSE_HEADER}}
+   </soapenv:Header>
+   <soapenv:Body>
+      <web:GetUserRequest>
+         <web:UserID>{{id}}</web:UserID>
+      </web:GetUserRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
